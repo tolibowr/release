@@ -25,6 +25,5 @@
 
 
 ## Authors
-
-- [@tolibowr](https://www.gitlab.com/tolibowr)
+Tolibow Rustam: [Github](https://www.github.com/tolibowr), [Gitlab](https://www.gitlab.com/tolibowr)
 
